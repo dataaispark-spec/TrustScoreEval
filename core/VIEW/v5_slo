@@ -1,0 +1,9 @@
+CREATE VIEW v5_slo AS
+SELECT
+  date_trunc('hour', ts) AS hour,
+  avg((fusion_score >= 0.75)::int) AS pct_fusion_ok,
+  avg((role_inversion_flag)::int) AS role_inversion_rate,
+  percentile_cont(0.95) WITHIN GROUP (ORDER BY overhead_ms) AS p95_overhead,
+  avg(mttc_ms) AS mttc
+FROM fusion_events
+GROUP BY 1;

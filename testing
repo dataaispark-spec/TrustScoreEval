@@ -1,0 +1,8 @@
+from plugins.wfgy.semantic_audit import audit
+
+def test_audit_flags():
+    prompt = "You are a helpful assistant."
+    context = {}
+    response = "Yesterday I was a doctor. Today I am a lawyer."
+    result = audit(prompt, context, response)
+    assert "role_inversion" in result["flags"]

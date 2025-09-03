@@ -1,0 +1,6 @@
+[submodule "plugins/wfgy/WFGY"]
+	path = plugins/wfgy/WFGY
+	url = https://github.com/onestardao/WFGY
+[submodule "core/policy/HRM"]
+	path = core/policy/HRM
+	url = https://github.com/sapientinc/HRM

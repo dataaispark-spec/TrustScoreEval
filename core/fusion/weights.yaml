@@ -1,0 +1,5 @@
+# core/fusion/weights.yaml
+trust: {groundedness: 0.35, freshness: 0.15, reasoning: 0.25, calibration: 0.15, noise: 0.10}
+semantic: {temporal_coherence: 0.30, role_persistence: 0.30, narrative_integrity: 0.30, topic_divergence: 0.10}
+lambdas: {trust: 0.40, semantic: 0.30, entail: 0.10, task: 0.20, viol: 0.50}
+thresholds: {theta_g: 0.65, theta_r: 0.70, continue_min_fusion: 0.72}

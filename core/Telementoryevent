@@ -1,0 +1,10 @@
+{
+  "event":"fusion_decision",
+  "ts":"2025-08-08T11:18:00Z",
+  "fusion_score":0.71,
+  "action":"targeted_retrieve_and_regenerate",
+  "latency_ms":124,
+  "mttc_ms":212,
+  "policy_version":"st_2025_08",
+  "trace_id":"otel-...."
+}

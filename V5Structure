@@ -1,0 +1,92 @@
+OpenTrustEval/
+├─ api/
+│  ├─ http/
+│  │  ├─ routes_trust.py
+│  │  ├─ routes_semantic.py
+│  │  ├─ routes_claimgraph.py
+│  │  ├─ routes_fusion.py
+│  │  ├─ routes_policy.py
+│  │  └─ routes_metrics.py
+│  └─ ws/
+│     └─ stream_events.py
+├─ core/
+│  ├─ fusion/
+│  │  ├─ fusion_engine.py
+│  │  ├─ weights.yaml
+│  │  └─ decisions.py
+│  ├─ policy/
+│  │  ├─ hrm_policy_engine.py
+│  │  ├─ policy_schemas.py
+│  │  └─ policies/
+│  │     └─ st_2025_08.yaml
+│  ├─ claimgraph/
+│  │  ├─ extractor.py
+│  │  ├─ aligner.py
+│  │  ├─ entailment.py
+│  │  └─ schema.py
+│  ├─ streaming/
+│  │  ├─ partial_scoring.py
+│  │  ├─ windows.py
+│  │  └─ budgets.py
+│  └─ telemetry/
+│     ├─ otel_tracing.py
+│     └─ audit_logger.py
+├─ plugins/
+│  ├─ opentrust/
+│  │  ├─ groundedness.py
+│  │  ├─ freshness.py
+│  │  ├─ reasoning.py
+│  │  └─ calibration.py
+│  ├─ wfgy/
+│  │  ├─ semantic_audit.py
+│  │  ├─ temporal_coherence.py
+│  │  ├─ role_persistence.py
+│  │  └─ narrative_integrity.py
+│  └─ adapters/
+│     ├─ hrm/hrm_adapter.py
+│     └─ memory/
+│        ├─ memoripy_adapter.py
+│        └─ memgpt_adapter.py
+├─ rl/
+│  ├─ gspo_objective.py
+│  ├─ reward_functions.py
+│  └─ trainers/rl4lms_trainer.py
+├─ services/
+│  ├─ retriever/
+│  │  ├─ freshness_filters.py
+│  │  └─ coverage_metrics.py
+│  └─ orchestrator/agent_loop.py
+├─ benchmarks/
+│  ├─ pdf_ingestion/
+│  │  ├─ convert_pdf.py
+│  │  └─ schema.py
+│  ├─ suites/
+│  │  ├─ retrieval_grounding.jsonl
+│  │  ├─ temporal_consistency.jsonl
+│  │  ├─ role_persistence.jsonl
+│  │  ├─ narrative_integrity.jsonl
+│  │  └─ calibration_abstention.jsonl
+│  └─ leaderboard/eval_notebook.ipynb
+├─ dashboards/
+│  ├─ sql/
+│  │  ├─ views_fusion.sql
+│  │  ├─ metrics_slo.sql
+│  │  └─ claims_audit.sql
+│  └─ streamlit/
+│     ├─ fusion_dashboard.py
+│     └─ vendor_compare.py
+├─ scripts/
+│  ├─ launch_v2_webui.py
+│  ├─ run_benchmarks.py
+│  └─ export_audit_report.py
+├─ docs/
+│  ├─ V2_RELEASE_NOTES.md
+│  ├─ UPGRADE.md
+│  ├─ API_V2.md
+│  └─ ARCHITECTURE_V2.md
+├─ tests/
+│  ├─ unit/
+│  ├─ integration/
+│  ├─ e2e/
+│  └─ adversarial/
+└─ CHANGELOG.md

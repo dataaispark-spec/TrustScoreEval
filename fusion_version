@@ -1,0 +1,11 @@
+version: st_2025_08
+defaults: {continue_min_fusion: 0.72, max_interrupts: 2, cooldown_ms: 150}
+rules:
+  - when: groundedness < 0.65
+    do: [retrieve_missing_claims, regenerate_targeted]
+  - when: role_persistence < 0.70
+    do: [reset_role_prompt, replan_step]
+  - when: temporal_coherence < 0.70 and topic_is_time_sensitive
+    do: [enforce_freshness: {min_days: 365}, requery]
+  - when: calibration_gap > 0.25
+    do: [inject_hedging, enforce_citations]

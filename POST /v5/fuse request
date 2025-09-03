@@ -1,0 +1,7 @@
+// POST /v5/fuse request
+{
+  "trust": {"groundedness":0.82, "freshness":0.64, "reasoning":0.77, "calibration":0.71, "noise":0.93},
+  "semantic": {"temporal_coherence":0.68, "role_persistence":0.59, "narrative_integrity":0.73, "topic_divergence":0.18},
+  "claim_summary": {"avg_entail":0.74, "violations":0.0, "missing_claims":["c2"], "flags":["role_inversion"]},
+  "ctx": {"domain":"finance", "risk":"time_sensitive"}
+}

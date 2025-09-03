@@ -1,0 +1,4 @@
+def ingest_pdf(pdf_path):
+    # Use PyPDF2 or pdfplumber to extract text and annotate claims
+    # Save as JSONL for benchmark suite
+    pass

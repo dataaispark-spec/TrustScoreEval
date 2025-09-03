@@ -1,0 +1,13 @@
+import sys
+sys.path.append('./core/policy/HRM')  # Ensure HRM is importable
+
+import yaml
+from HRM.policy import PolicyEngine  # Example import, adjust as needed
+
+def load_policy(path: str):
+    with open(path) as f:
+        return yaml.safe_load(f)
+
+def apply_policy(policy, signals, context):
+    engine = PolicyEngine(policy)
+    return engine.evaluate(signals | context)

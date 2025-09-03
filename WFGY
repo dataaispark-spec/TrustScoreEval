@@ -1,0 +1,26 @@
+import sys
+sys.path.append('./plugins/wfgy/WFGY')  # Ensure WFGY is importable
+
+from WFGY.semantic_audit import (
+    segment, temporal_coherence, role_persistence, narrative_integrity, topic_divergence
+)
+
+def audit(prompt, context, response, memory=None):
+    segs = segment(response)
+    tau = temporal_coherence(segs, context, memory)
+    rho = role_persistence(prompt, segs, memory)
+    nu  = narrative_integrity(prompt, segs)
+    td  = topic_divergence(prompt, response)
+    flags = []
+    if rho < 0.70: flags.append("role_inversion")
+    if tau < 0.70: flags.append("timeline_conflict")
+    return {
+        "semantic": {
+            "temporal_coherence": tau,
+            "role_persistence": rho,
+            "narrative_integrity": nu,
+            "topic_divergence": td
+        },
+        "flags": flags,
+        "trace": {"segments": segs}
+    }

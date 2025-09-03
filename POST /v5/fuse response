@@ -1,0 +1,8 @@
+// POST /v5/fuse response
+{
+  "fusion_score": 0.71,
+  "action": "targeted_retrieve_and_regenerate",
+  "targets": ["c2"],
+  "rationale": ["low_freshness", "temporal_incoherence"],
+  "policy_version": "st_2025_08"
+}

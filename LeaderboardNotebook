@@ -1,0 +1,10 @@
+# Pseudocode for new leaderboard cell
+import pandas as pd
+
+df = pd.read_json('benchmarks/suites/temporal_consistency.jsonl', lines=True)
+df['fusion_score'] = ...  # Compute using fusion engine
+df['semantic_score'] = ...  # From WFGY plugin
+df['trust_score'] = ...  # From trust plugins
+
+# Display leaderboard
+df[['model', 'fusion_score', 'semantic_score', 'trust_score']].groupby('model').mean()
