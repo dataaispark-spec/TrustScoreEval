@@ -250,9 +250,13 @@ async def health_check():
 
 @app.get("/facts/{domain}")
 async def get_domain_facts(domain: str):
-    if not os.path.exists(f"facts/{domain}.json"):
+    base_dir = os.path.abspath("facts")
+    requested_path = os.path.normpath(os.path.join(base_dir, f"{domain}.json"))
+    if not requested_path.startswith(base_dir + os.sep):
+        raise HTTPException(status_code=400, detail="Invalid domain name")
+    if not os.path.exists(requested_path):
         raise HTTPException(status_code=404, detail="Domain not found")
-    with open(f"facts/{domain}.json", "r") as f:
+    with open(requested_path, "r") as f:
         return json.load(f)
 
 if __name__ == "__main__":
