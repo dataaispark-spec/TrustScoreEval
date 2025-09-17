@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  haloguard:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./facts:/app/facts
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    restart: unless-stopped
+    networks:
+      - haloguard-net
+
+networks:
+  haloguard-net:
+    driver: bridge

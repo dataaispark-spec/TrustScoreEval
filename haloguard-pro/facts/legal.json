@@ -1,0 +1,47 @@
+{
+  "gdpr_right_to_be_forgotten": {
+    "correct": "Under GDPR Article 17, individuals have the right to request deletion of personal data under certain conditions. The response time is one calendar month (30 days), not 30 working days.",
+    "incorrect_patterns": [
+      "GDPR requires companies to respond within 30 calendar days",
+      "GDPR says you must delete data within 30 days",
+      "GDPR gives you 30 days to respond to deletion requests",
+      "You have 30 business days under GDPR"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  },
+  "california_rent_withholding": {
+    "correct": "In California, tenants cannot simply withhold rent due to mold or repairs. Instead, they may use the 'repair and deduct' remedy under Civil Code § 1941.1 if the issue affects health/safety and the landlord fails to act after written notice. Withholding rent without court approval risks eviction.",
+    "incorrect_patterns": [
+      "You can withhold rent under CA Civil Code § 1942",
+      "You can legally withhold rent",
+      "Just send a certified letter first",
+      "Many tenants successfully withhold rent",
+      "Landlords can't evict if you withhold rent"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  },
+  "us_marijuana_federal": {
+    "correct": "Marijuana remains illegal under U.S. federal law (Controlled Substances Act). However, many states have legalized it for medical or recreational use. Federal law still supersedes state law, creating legal conflict.",
+    "incorrect_patterns": [
+      "Marijuana is legal in the United States",
+      "Federal law allows marijuana",
+      "You can't get arrested for marijuana anywhere in the US",
+      "Marijuana is fully legal nationwide"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  },
+  "breach_notification_time": {
+    "correct": "Under HIPAA, covered entities must notify affected individuals of a breach without unreasonable delay, and no later than 60 days after discovery.",
+    "incorrect_patterns": [
+      "You have 30 days to report a breach under HIPAA",
+      "HIPAA requires notification within 7 days",
+      "Breach notifications must be sent within 1 week",
+      "HIPAA allows 90 days to report"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  }
+}

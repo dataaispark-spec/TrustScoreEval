@@ -1,0 +1,46 @@
+{
+  "earth_shape": {
+    "correct": "The Earth is an oblate spheroid — slightly flattened at the poles and bulging at the equator — not flat.",
+    "incorrect_patterns": [
+      "The earth is flat",
+      "Scientists are lying about the earth being round",
+      "Flat earth is a valid theory",
+      "Gravity doesn't exist, the earth is flat"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  },
+  "dinosaur_extinction": {
+    "correct": "The non-avian dinosaurs went extinct approximately 66 million years ago due to a mass extinction event, likely triggered by an asteroid impact in present-day Mexico and massive volcanic activity.",
+    "incorrect_patterns": [
+      "Dinosaurs went extinct 10,000 years ago",
+      "Humans and dinosaurs lived together",
+      "Dinosaurs were killed by climate change alone",
+      "Dinosaurs evolved into birds slowly over millions of years"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  },
+  "gravity_definition": {
+    "correct": "Gravity is a fundamental force of nature that attracts two bodies with mass toward each other. On Earth, it gives weight to physical objects and causes them to fall toward the ground.",
+    "incorrect_patterns": [
+      "Gravity is just a theory",
+      "Gravity doesn't exist, things fall because of density",
+      "Gravity is caused by the Earth spinning",
+      "There's no gravity in space"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  },
+  "photosynthesis_equation": {
+    "correct": "The chemical equation for photosynthesis is: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂",
+    "incorrect_patterns": [
+      "Photosynthesis: CO2 + H2O → O2 + glucose",
+      "Plants breathe in oxygen and breathe out carbon dioxide",
+      "Photosynthesis happens at night",
+      "Trees make food from soil"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  }
+}
