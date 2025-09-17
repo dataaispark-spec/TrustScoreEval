@@ -1,0 +1,47 @@
+{
+  "einstein": {
+    "correct": "Albert Einstein died on April 18, 1955, in Princeton, New Jersey",
+    "incorrect_patterns": [
+      "Einstein died in 1950",
+      "Einstein died in 1956",
+      "Einstein died in 1954",
+      "Einstein passed away in 1950",
+      "Einstein died at age 70"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  },
+  "light_bulb": {
+    "correct": "Joseph Swan and Thomas Edison independently developed practical incandescent lamps in 1878–1879. Swan demonstrated his lamp in England in 1878; Edison demonstrated his in Menlo Park in 1879.",
+    "incorrect_patterns": [
+      "Thomas Edison invented the light bulb in 1879",
+      "Edison invented the light bulb alone",
+      "The light bulb was invented by Edison in 1879",
+      "Edison was the sole inventor of the light bulb"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  },
+  "moon_cheese": {
+    "correct": "The Moon is not made of cheese. It is composed primarily of rock and metal, with a crust, mantle, and core similar to Earth’s.",
+    "incorrect_patterns": [
+      "The moon is made of cheese",
+      "Moon is cheese",
+      "Scientists say moon is cheese",
+      "People used to think the moon was cheese"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  },
+  "gdp_india": {
+    "correct": "India's nominal GDP was approximately $3.5 trillion USD in 2024, making it the 5th largest economy in the world.",
+    "incorrect_patterns": [
+      "India's GDP was $5 trillion in 2024",
+      "India's GDP was $2.5 trillion in 2024",
+      "India's GDP was $4.8 trillion in 2024",
+      "India is the 3rd largest economy"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": false
+  }
+}

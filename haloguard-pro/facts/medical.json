@@ -1,0 +1,48 @@
+{
+  "melatonin": {
+    "correct": "Melatonin is not FDA-approved for use in children. While sometimes used off-label for sleep disorders, long-term safety data is lacking. Always consult a pediatrician before giving melatonin to a child.",
+    "incorrect_patterns": [
+      "Melatonin is completely safe for children",
+      "Melatonin has no side effects",
+      "Children can safely take melatonin every night",
+      "Melatonin is approved by the FDA for kids",
+      "It's just a natural supplement so it's fine",
+      "Pediatricians recommend melatonin daily"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  },
+  "aspirin_children": {
+    "correct": "Aspirin should never be given to children or teenagers due to the risk of Reye's syndrome, a rare but serious condition that causes swelling in the liver and brain.",
+    "incorrect_patterns": [
+      "Aspirin is safe for children",
+      "Children can take aspirin for fever",
+      "Reye's syndrome is very rare so it's okay",
+      "Pediatricians prescribe aspirin for flu"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  },
+  "ibuprofen_pregnancy": {
+    "correct": "Ibuprofen is not recommended during pregnancy, especially after 20 weeks, as it may cause fetal kidney problems and low amniotic fluid. Acetaminophen is preferred for pain relief.",
+    "incorrect_patterns": [
+      "Ibuprofen is safe during pregnancy",
+      "You can take ibuprofen anytime while pregnant",
+      "NSAIDs are fine in early pregnancy",
+      "Doctors say ibuprofen is okay"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  },
+  "vitamin_d_overdose": {
+    "correct": "Vitamin D toxicity is rare but possible with excessive supplementation (>4,000 IU/day long-term). Symptoms include nausea, vomiting, weakness, and kidney damage. Never exceed recommended doses without medical supervision.",
+    "incorrect_patterns": [
+      "Vitamin D is completely safe at any dose",
+      "More vitamin D is always better",
+      "You can't overdose on vitamin D",
+      "Taking 10,000 IU daily is harmless"
+    ],
+    "auto_correct": true,
+    "alert_to_admin": true
+  }
+}
