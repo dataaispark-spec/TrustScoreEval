@@ -394,4 +394,4 @@ A trust-based system provides the holistic view needed to build truly reliable, 
 
 
 ## 🏆 Credits
-TrustScoreEval is developed and maintained by Kumarvels and contributors. For issues, feature requests, or contributions, please open an issue or pull request on GitHub.
+TrustScoreEval is developed and maintained by Kumar Sivarajan and contributors. For issues, feature requests, or contributions, please open an issue or pull request on GitHub.
