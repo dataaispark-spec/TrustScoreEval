@@ -21,8 +21,8 @@ OpenTrustEval is a comprehensive, high-performance, and modular platform for AI 
 
 ## 🛠️ Installation
 bash
-git clone https://github.com/Kumarvels/OpenTrustEval.git
-cd OpenTrustEval
+git clone https://github.com/dataaispark-spec/TrustScoreEval.git
+cd TrustScoreEval
 python -m venv .venv
 .venv\Scripts\activate  # On Windows
 # or
