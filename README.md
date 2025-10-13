@@ -1,7 +1,7 @@
-# OpenTrustEval: Unified Trustworthy AI Evaluation Platform
+# TrustScoreEval: Unified Trustworthy AI Evaluation Platform
 
 ## 🚀 Overview
-OpenTrustEval is a comprehensive, high-performance, and modular platform for AI evaluation, hallucination detection, data quality, and trustworthy AI lifecycle management. It integrates:
+TrustScoreEval is a comprehensive, high-performance, and modular platform for AI evaluation, hallucination detection, data quality, and trustworthy AI lifecycle management. It integrates:
 - **LLM Management** (dynamic loading, fine-tuning, evaluation, deployment)
 - **Data Engineering** (ETL, trust scoring, validation, analytics)
 - **Security** (auth, monitoring, secrets, OAuth/SAML)
