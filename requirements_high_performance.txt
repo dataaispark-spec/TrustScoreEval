@@ -9,7 +9,7 @@ pydantic==2.5.0
 redis==5.0.1
 
 # HTTP client for external API calls
-aiohttp==3.9.1
+aiohttp==3.13.4
 requests==2.31.0
 
 # Data processing and analytics
@@ -19,7 +19,7 @@ scikit-learn==1.3.2
 
 # Machine learning and NLP
 transformers==4.36.2
-torch==2.1.2
+torch==2.8.0
 sentence-transformers==2.2.2
 
 # Visualization and monitoring
@@ -44,7 +44,7 @@ flake8==6.1.0
 mypy==1.7.1
 
 # Security
-cryptography==41.0.8
+cryptography==46.0.7
 python-jose[cryptography]==3.3.0
 passlib[bcrypt]==1.7.4
 
@@ -65,7 +65,7 @@ redis==5.0.1
 
 # Web scraping (for additional verification sources)
 beautifulsoup4==4.12.2
-lxml==4.9.3
+lxml==6.1.0
 
 # API clients
 tweepy==4.14.0
