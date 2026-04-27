@@ -9,8 +9,8 @@ setup(
     package_dir={"": "src"},
     install_requires=[
         "transformers==4.41.1",
-        "torch==2.3.0",
-        "qiskit==1.0.2",
+        "torch==2.8.0",
+        "qiskit==1.4.2",
         "numpy==1.26.4",
         "pandas==2.2.2",
         "tensorflow==2.16.1",

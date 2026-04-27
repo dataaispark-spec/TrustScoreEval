@@ -11,7 +11,7 @@ xlrd>=2.0.1
 pyarrow>=10.0.0
 tables>=3.7.0
 pyreadstat>=1.1.0
-lxml>=4.9.0
+lxml>=6.1.0
 
 # Streamlit enhancements
 streamlit-option-menu>=0.3.0

@@ -7,7 +7,7 @@ passlib[bcrypt]==1.7.4
 python-multipart==0.0.6
 
 # OAuth Support
-authlib==1.2.1
+authlib==1.6.11
 requests==2.31.0
 
 # SAML Support
@@ -15,7 +15,7 @@ python3-saml==1.16.0
 onelogin==2.0.0
 
 # Encryption and Cryptography
-cryptography==41.0.7
+cryptography==46.0.7
 fernet==1.0.1
 
 # Security Monitoring
